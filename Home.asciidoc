@@ -1,0 +1,13 @@
+# Diagrama UML da Loja
+***
+
+
+image::https://camo.githubusercontent.com/fe18f8059a9e05a4cf060aa2f9333be7d5e7921f9512e24a7fee123cf4e080b9/68747470733a2f2f692e696d6775722e636f6d2f616969744544432e706e67[Diagrama UML]
+
+# Recursos Utimizados (até o momento)
+* Spring Tool Suit
+* GitHub
+* Postman
+* Java 8
+* Maven
+Banco de dados H2 (testes) e criação de tabelas com dados automaticamente  (dados gerados instanciação na classe main (COMMANDRUNNER).
